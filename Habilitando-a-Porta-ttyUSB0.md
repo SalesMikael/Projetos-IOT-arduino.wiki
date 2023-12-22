@@ -1,4 +1,4 @@
-# No caso de usuarios de distribuições DEBIAN, pode acontecer de apresentar o seguinte erro:
+# No caso de usuarios de distribuições DEBIAN, pode apresentar o seguinte erro:
 
 fatal esptool.py error occurred: [Errno 13] could not open port /dev/ttyUSB0: [Errno 13] Permission denied: '/dev/ttyUSB0'esptool.py v3.0
 Serial port /dev/ttyUSB0
