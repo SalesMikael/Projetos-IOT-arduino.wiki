@@ -18,29 +18,9 @@ http://arduino.esp8266.com/stable/package_esp8266com_index.json, https://raw.git
 
 ![esp4](https://github.com/SalesMikael/Projetos-IOT-arduino/assets/109618804/1b49d3b2-7d66-4c19-b7b4-b3fa6f969ac0)
 
-# Testando a instalação
-Para testar a instalação do complemento ESP8266, faremos upload de um código simples que pisca o LED integrado (GPIO 2).
+### 5. Após realizado os passos anteriores, pesquise no gerenciador de placas por "ESP8266" e clique em instalar. após isso a instalação está concluída.
 
-Copie o seguinte código para o seu Arduino IDE:
 
-#include <Arduino.h>
 
-#define LED 2
-
-void setup() {
-  // put your setup code here, to run once:
-  Serial.begin(115200);
-  pinMode(LED, OUTPUT);
-}
-
-void loop() {
-  // put your main code here, to run repeatedly:
-  digitalWrite(LED, HIGH);
-  Serial.println("LED is on");
-  delay(1000);
-  digitalWrite(LED, LOW);
-  Serial.println("LED is off");
-  delay(1000);
-}
 
 
